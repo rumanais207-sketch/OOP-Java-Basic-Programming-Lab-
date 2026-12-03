@@ -1,0 +1,15 @@
+C1|Rumana|r@mail.com|pass123|Client||0.0|0.0|0.0|0.0|0.0|0.0
+F2|karim|k@mail.com|pass123|Freelancer|Design|0.0|0.0|3500.0|0.0|0.0|0.0
+C3|faria|f@mail.com|pass123|Client||0.0|0.0|0.0|2000.0|2000.0|0.0
+C4|tania|t@mail.com|pass123|Client||0.0|0.0|0.0|0.0|0.0|0.0
+C5|jerin|j@mail.com|pass123|Client||9500.0|0.0|0.0|2000.0|2000.0|0.0
+C6|iftu|i@mail.com|pass123|Client||8000.0|0.0|0.0|0.0|0.0|0.0
+F7|Borhan|B@mail.com|pass1234|Freelancer|Logo Design,Graphic Design,Brand Identity,UI/UX Design,Web Design,Photoshop|0.0|0.0|0.0|0.0|0.0|0.0
+C8|client|c@mail.com|pass1234|Client||0.0|0.0|0.0|0.0|0.0|0.0
+C9|Shofiq|s@mail.com|pass1234|Client||8500.0|0.0|0.0|1500.0|1500.0|0.0
+F10|mahima|m@mail.com|pass1234|Freelancer|Logo Design,Grapfic Design,Brand Identity,UI/UX Design,Illustration Photoshop|0.0|0.0|0.0|0.0|0.0|0.0
+F11|Zara|Z@mail.com|pass123|Freelancer|Logo Design,Graphic Design,UI/UX Design,Illustration,Ohoto|0.0|0.0|0.0|0.0|0.0|0.0
+F12|Arzu|A@mail.com|pass123|Freelancer|Logo Design,Graphic Desigh,Illustration,Photoshop,UI/UX Design|0.0|0.0|4000.0|0.0|0.0|0.0
+C13|Rumana|rumana@mail.com|pass123|Client||8000.0|0.0|0.0|2000.0|2000.0|0.0
+F14|Sahid|sahid@mail.com|pass123|Freelancer|Logo Design,Grafic Design,Illustration,Photoshop|0.0|0.0|3000.0|0.0|0.0|0.0
+C15|Anju|anju@mail.com|pass123|Client||8000.0|0.0|0.0|3000.0|3000.0|0.0

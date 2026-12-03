@@ -1,0 +1,8 @@
+Freelancer|ruman@mail.com|pass123|Rumana Islam|Logo Design,Graphic Design, Illustration,Photoshop, UX/UI Design.|0.0|0.0|0|0
+Freelancer|rahim@mail.com|pass123|Rahima Khan|Logo Design,Graphic Design, Illustration,Photoshop, UX/UI Design.|0.0|5000.0|0|0
+Client|faruq@mail.com|pass123|Faruq|0.0|0.0|0.0
+Client|sari@mail.com|pass123|Sahria|0.0|0.0|0.0
+Client|sari@mail.comp|pass123|Sahria|0.0|0.0|0.0
+Client|noorul@mail.com|pass123|Noorul|5000.0|0.0|5000.0
+Client|fariaz@mail.com|pass123|Fariaz Ahmed|0.0|0.0|0.0
+Client|fari@mail.com|pass123|Faria Islam|0.0|0.0|0.0

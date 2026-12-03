@@ -1,0 +1,5 @@
+O1|C9|F2|G2|Logo Design|1500.0|IN_PROGRESS|Ineed aclean and minimalist logo design|false
+O2|C5|F2|G1|Logo Design|2000.0|IN_PROGRESS|Need a professional logo for my business|false
+O3|C3|F12|G4|Logo Design|2000.0|IN_PROGRESS|Need a professional logo for my business|false
+O4|C13|F12|G4|Logo Design|2000.0|IN_PROGRESS|Need a professional logo design dor my business|false
+O5|C15|F14|G5|Logo Design|3000.0|IN_PROGRESS|Need this project completed as soon as possible.|false

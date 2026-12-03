@@ -1,0 +1,5 @@
+G1|Logo Design|Design|2000.0|3|F2|karim
+G2|Logo Design|Design|1500.0|3|F2|karim
+G3|Professionsl Logo Design |Design|3000.0|3|F10|mahima
+G4|Logo Design|Design|2000.0|3|F12|Arzu
+G5|Logo Design|Design|3000.0|3|F14|Sahid
